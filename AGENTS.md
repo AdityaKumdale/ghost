@@ -18,7 +18,7 @@ mostly free. Diarization is out of scope until a Zoom/Meet bridge (expansion pac
 ## Hard constraints
 
 - **Free tools only.** No paid APIs, no GPU. Prefer local tools (LiveKit server,
-  Silero VAD, faster-whisper, Piper/Kokoro, Ollama). Free cloud tiers (Groq, LiveKit
+  Silero VAD, faster-whisper, Kokoro, Ollama). Free cloud tiers (Groq, LiveKit
   Cloud) are fallbacks only, because their limits change and run out.
 - **Python** (managed with `uv`). TypeScript only later, for an optional dashboard.
 - **No real meeting audio goes to third-party APIs.** Use synthetic conversations.
