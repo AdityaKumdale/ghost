@@ -39,4 +39,4 @@ See [docs/architecture.md](docs/architecture.md).
 
 ## License
 
-TBD (MIT or Apache-2.0).
+[MIT](LICENSE)

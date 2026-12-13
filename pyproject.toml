@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ghost"
+version = "0.1.0"
+description = "Turn-taking and floor-arbitration engine for multi-party AI voice agents"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+# Empty on purpose: ghost.core is 100% pure Python (stdlib + typing only).
+# Vendor SDKs (LiveKit, Whisper, Kokoro, etc.) join later as optional extras.
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.9",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ghost"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+# E/F = syntax & undefined-name bugs, I = import sorting,
+# B = common Python pitfalls, UP = modern 3.12 syntax, SIM = cleanups
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
