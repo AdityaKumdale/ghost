@@ -74,7 +74,7 @@ Zoom/Meet bridging, dashboard. New ideas go to
 
 ## Current milestone
 
-**M0 - Foundations** (no voice code). Update this line when the milestone changes.
+**M1 - Research and events**. Update this line when the milestone changes.
 Full roadmap: `../ghost-notes/plan/roadmap.md`.
 
 ## Research and library APIs
